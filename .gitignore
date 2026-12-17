@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.env*
+!.env.example
+playwright-report/
+test-results/
+lab/
+.hallmark/
+scrollcraft/
+.impeccable/

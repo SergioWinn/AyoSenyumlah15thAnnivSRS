@@ -1,0 +1,41 @@
+{
+  "name": "srs-ayo-senyumlah-15th-anniv",
+  "version": "1.0.0",
+  "description": "Absen CAT konser serta jadwal Personal Meet & Greet dan 2-Shot JKT48 15th Anniversary.",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SergioWinn/AyoSenyumlah15thAnnivSRS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SergioWinn/AyoSenyumlah15thAnnivSRS/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "supabase",
+    "vercel",
+    "jkt48",
+    "akb48",
+    "event-schedule"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@supabase/supabase-js": "^2.116.0",
+    "next": "^16.3.5",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.63.0"
+  }
+}
